@@ -1,0 +1,268 @@
+Start testing: Apr 03 15:11 US Eastern Daylight Time
+----------------------------------------------------------
+1/14 Testing: test_read_ram
+1/14 Test: test_read_ram
+Command: "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/test_RAM.exe" "read_ram"
+Directory: C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build
+"test_read_ram" start time: Apr 03 15:11 US Eastern Daylight Time
+Output:
+----------------------------------------------------------
+Test reading from valid memory address passed.
+Error: Attempted to read from invalid memory address.
+Test reading from invalid memory address passed.
+Total passed tests: 2/2
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_read_ram" end time: Apr 03 15:11 US Eastern Daylight Time
+"test_read_ram" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/14 Testing: test_write_instruction_ram
+2/14 Test: test_write_instruction_ram
+Command: "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/test_RAM.exe" "write_instruction"
+Directory: C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build
+"test_write_instruction_ram" start time: Apr 03 15:11 US Eastern Daylight Time
+Output:
+----------------------------------------------------------
+Error: Attempted to write to invalid memory address.
+Test writing instruction to memory outside memory space passed.
+Test writing instruction to memory outside memory space passed.
+Total passed tests: 2/2
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"test_write_instruction_ram" end time: Apr 03 15:11 US Eastern Daylight Time
+"test_write_instruction_ram" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/14 Testing: test_write_stack_ram
+3/14 Test: test_write_stack_ram
+Command: "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/test_RAM.exe" "write_stack"
+Directory: C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build
+"test_write_stack_ram" start time: Apr 03 15:11 US Eastern Daylight Time
+Output:
+----------------------------------------------------------
+Error: Attempted to write to invalid memory address on the stack.
+Test writing instruction to memory outside stack space passed.
+Error: Attempted to write to invalid memory address on the stack.
+Test writing instruction to memory outside stack space passed.
+Test writing instruction to memory outside stack space passed.
+Total passed tests: 3/3
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"test_write_stack_ram" end time: Apr 03 15:11 US Eastern Daylight Time
+"test_write_stack_ram" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/14 Testing: test_write_byte_ram
+4/14 Test: test_write_byte_ram
+Command: "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/test_RAM.exe" "write_byte"
+Directory: C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build
+"test_write_byte_ram" start time: Apr 03 15:11 US Eastern Daylight Time
+Output:
+----------------------------------------------------------
+Error: Attempted to write to invalid memory address in the program data.
+Test writing instruction to memory outside stack space passed.
+Test writing instruction to memory outside stack space passed.
+Total passed tests: 2/2
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"test_write_byte_ram" end time: Apr 03 15:11 US Eastern Daylight Time
+"test_write_byte_ram" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/14 Testing: test_cpu_lda
+5/14 Test: test_cpu_lda
+Command: "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/test_CPU.exe" "test_lda"
+Directory: C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build
+"test_cpu_lda" start time: Apr 03 15:11 US Eastern Daylight Time
+Output:
+----------------------------------------------------------
+LDA instruction executed. Value loaded into accumulator (A): 1
+Test LDA passed.
+Total passed tests: 1/1
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"test_cpu_lda" end time: Apr 03 15:11 US Eastern Daylight Time
+"test_cpu_lda" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/14 Testing: test_cpu_adc
+6/14 Test: test_cpu_adc
+Command: "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/test_CPU.exe" "test_adc"
+Directory: C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build
+"test_cpu_adc" start time: Apr 03 15:11 US Eastern Daylight Time
+Output:
+----------------------------------------------------------
+LDA instruction executed. Value loaded into accumulator (A): 1
+ADC instruction executed. Result stored at memory address: 200
+Test ADC passed.
+Total passed tests: 1/1
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"test_cpu_adc" end time: Apr 03 15:11 US Eastern Daylight Time
+"test_cpu_adc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/14 Testing: test_cpu_sbc
+7/14 Test: test_cpu_sbc
+Command: "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/test_CPU.exe" "test_sbc"
+Directory: C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build
+"test_cpu_sbc" start time: Apr 03 15:11 US Eastern Daylight Time
+Output:
+----------------------------------------------------------
+LDA instruction executed. Value loaded into accumulator (A): 1
+Value Before SBC = 2
+SBC instruction executed. Result stored at memory address: 300
+Test SBC passed.
+Total passed tests: 1/1
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"test_cpu_sbc" end time: Apr 03 15:11 US Eastern Daylight Time
+"test_cpu_sbc" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/14 Testing: test_cpu_and
+8/14 Test: test_cpu_and
+Command: "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/test_CPU.exe" "test_and"
+Directory: C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build
+"test_cpu_and" start time: Apr 03 15:11 US Eastern Daylight Time
+Output:
+----------------------------------------------------------
+LDA instruction executed. Value loaded into accumulator (A): 1
+AND instruction executed. Result stored in accumulator (A): 1
+Test AND passed.
+Total passed tests: 1/1
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"test_cpu_and" end time: Apr 03 15:11 US Eastern Daylight Time
+"test_cpu_and" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/14 Testing: test_cpu_eor
+9/14 Test: test_cpu_eor
+Command: "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/test_CPU.exe" "test_eor"
+Directory: C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build
+"test_cpu_eor" start time: Apr 03 15:11 US Eastern Daylight Time
+Output:
+----------------------------------------------------------
+LDA instruction executed. Value loaded into accumulator (A): 1
+EOR instruction executed. Result stored in accumulator (A): 2
+Test OR passed.
+Total passed tests: 1/1
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"test_cpu_eor" end time: Apr 03 15:11 US Eastern Daylight Time
+"test_cpu_eor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/14 Testing: test_cpu_jmp
+10/14 Test: test_cpu_jmp
+Command: "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/test_CPU.exe" "test_jmp"
+Directory: C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build
+"test_cpu_jmp" start time: Apr 03 15:11 US Eastern Daylight Time
+Output:
+----------------------------------------------------------
+JMP instruction executed. Jumping to address: f
+Test JMP passed.
+Total passed tests: 1/1
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_cpu_jmp" end time: Apr 03 15:11 US Eastern Daylight Time
+"test_cpu_jmp" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/14 Testing: test_cpu_psh
+11/14 Test: test_cpu_psh
+Command: "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/test_CPU.exe" "test_psh"
+Directory: C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build
+"test_cpu_psh" start time: Apr 03 15:11 US Eastern Daylight Time
+Output:
+----------------------------------------------------------
+LDA instruction executed. Value loaded into accumulator (A): 1
+PSH instruction executed. Accumulator value pushed onto stack.
+Test PSH passed.
+Total passed tests: 1/1
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"test_cpu_psh" end time: Apr 03 15:11 US Eastern Daylight Time
+"test_cpu_psh" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/14 Testing: test_cpu_pop
+12/14 Test: test_cpu_pop
+Command: "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/test_CPU.exe" "test_pop"
+Directory: C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build
+"test_cpu_pop" start time: Apr 03 15:11 US Eastern Daylight Time
+Output:
+----------------------------------------------------------
+LDA instruction executed. Value loaded into accumulator (A): 1
+PSH instruction executed. Accumulator value pushed onto stack.
+LDA instruction executed. Value loaded into accumulator (A): 0
+POP instruction executed. Accumulator value popped from stack.
+Test POP passed.
+Total passed tests: 1/1
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"test_cpu_pop" end time: Apr 03 15:11 US Eastern Daylight Time
+"test_cpu_pop" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/14 Testing: test_cache_1
+13/14 Test: test_cache_1
+Command: "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/test_CPU.exe" "test_cache_1"
+Directory: C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build
+"test_cache_1" start time: Apr 03 15:11 US Eastern Daylight Time
+Output:
+----------------------------------------------------------
+Test Cache Update if location is already in cache passed.
+Total passed tests: 1/1
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_cache_1" end time: Apr 03 15:11 US Eastern Daylight Time
+"test_cache_1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/14 Testing: test_cache_2
+14/14 Test: test_cache_2
+Command: "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/test_CPU.exe" "test_cache_2"
+Directory: C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build
+"test_cache_2" start time: Apr 03 15:11 US Eastern Daylight Time
+Output:
+----------------------------------------------------------
+Test Cache Update if location is doesn't exist in cache passed.
+Total passed tests: 1/1
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_cache_2" end time: Apr 03 15:11 US Eastern Daylight Time
+"test_cache_2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 03 15:11 US Eastern Daylight Time

@@ -1,0 +1,50 @@
+[
+{
+  "directory": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Emulator.dir/includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\Emulator.dir\\src\\Emulator.cpp.obj -c C:\\Users\\onlya\\VSCode\\CPU-Emulator-Lab-Student-Version\\src\\Emulator.cpp",
+  "file": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/src/Emulator.cpp",
+  "output": "CMakeFiles/Emulator.dir/src/Emulator.cpp.obj"
+},
+{
+  "directory": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Emulator.dir/includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\Emulator.dir\\src\\CPU.cpp.obj -c C:\\Users\\onlya\\VSCode\\CPU-Emulator-Lab-Student-Version\\src\\CPU.cpp",
+  "file": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/src/CPU.cpp",
+  "output": "CMakeFiles/Emulator.dir/src/CPU.cpp.obj"
+},
+{
+  "directory": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/Emulator.dir/includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\Emulator.dir\\src\\RAM.cpp.obj -c C:\\Users\\onlya\\VSCode\\CPU-Emulator-Lab-Student-Version\\src\\RAM.cpp",
+  "file": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/src/RAM.cpp",
+  "output": "CMakeFiles/Emulator.dir/src/RAM.cpp.obj"
+},
+{
+  "directory": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/test_CPU.dir/includes_CXX.rsp -g -o CMakeFiles\\test_CPU.dir\\tests\\test_CPU.cpp.obj -c C:\\Users\\onlya\\VSCode\\CPU-Emulator-Lab-Student-Version\\tests\\test_CPU.cpp",
+  "file": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/tests/test_CPU.cpp",
+  "output": "CMakeFiles/test_CPU.dir/tests/test_CPU.cpp.obj"
+},
+{
+  "directory": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/test_CPU.dir/includes_CXX.rsp -g -o CMakeFiles\\test_CPU.dir\\src\\CPU.cpp.obj -c C:\\Users\\onlya\\VSCode\\CPU-Emulator-Lab-Student-Version\\src\\CPU.cpp",
+  "file": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/src/CPU.cpp",
+  "output": "CMakeFiles/test_CPU.dir/src/CPU.cpp.obj"
+},
+{
+  "directory": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/test_CPU.dir/includes_CXX.rsp -g -o CMakeFiles\\test_CPU.dir\\src\\RAM.cpp.obj -c C:\\Users\\onlya\\VSCode\\CPU-Emulator-Lab-Student-Version\\src\\RAM.cpp",
+  "file": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/src/RAM.cpp",
+  "output": "CMakeFiles/test_CPU.dir/src/RAM.cpp.obj"
+},
+{
+  "directory": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/test_RAM.dir/includes_CXX.rsp -g -o CMakeFiles\\test_RAM.dir\\tests\\test_RAM.cpp.obj -c C:\\Users\\onlya\\VSCode\\CPU-Emulator-Lab-Student-Version\\tests\\test_RAM.cpp",
+  "file": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/tests/test_RAM.cpp",
+  "output": "CMakeFiles/test_RAM.dir/tests/test_RAM.cpp.obj"
+},
+{
+  "directory": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/test_RAM.dir/includes_CXX.rsp -g -o CMakeFiles\\test_RAM.dir\\src\\RAM.cpp.obj -c C:\\Users\\onlya\\VSCode\\CPU-Emulator-Lab-Student-Version\\src\\RAM.cpp",
+  "file": "C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/src/RAM.cpp",
+  "output": "CMakeFiles/test_RAM.dir/src/RAM.cpp.obj"
+}
+]

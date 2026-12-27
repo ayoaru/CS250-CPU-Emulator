@@ -1,0 +1,8 @@
+C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/CMakeFiles/Emulator.dir
+C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/CMakeFiles/test_CPU.dir
+C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/CMakeFiles/test_RAM.dir
+C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/CMakeFiles/package.dir
+C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/CMakeFiles/package_source.dir
+C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/CMakeFiles/test.dir
+C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/CMakeFiles/edit_cache.dir
+C:/Users/onlya/VSCode/CPU-Emulator-Lab-Student-Version/build/CMakeFiles/rebuild_cache.dir
